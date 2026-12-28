@@ -1,0 +1,8 @@
+{
+  "name": "animation-studio",
+  "version": "0.1.0",
+  "description": "Helps Claude plan, animate and assemble short animated videos with real motion, following the user's voice-cleanup and ricks-clips workflows.",
+  "author": {
+    "name": "TODO: author name"
+  }
+}
